@@ -1,0 +1,11 @@
+{
+  "display_name": "✨ S26 Ultra 内娱追星小手机 Pro",
+  "loading_order": 100,
+  "requires": [],
+  "optional": [],
+  "js": "index.js",
+  "css": "style.css",
+  "author": "S26 Custom (CN-Ent Pro Edition)",
+  "version": "2.0.0",
+  "homePage": ""
+}
